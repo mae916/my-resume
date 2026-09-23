@@ -158,10 +158,6 @@ export default function RootLayout({
                 'Docker',
                 'AWS',
               ],
-              worksFor: {
-                '@type': 'Organization',
-                name: '다온더케어',
-              },
               address: {
                 '@type': 'PostalAddress',
                 addressLocality: 'Incheon',
