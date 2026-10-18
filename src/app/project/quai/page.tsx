@@ -143,7 +143,7 @@ export default function QuaiPage() {
           </h2>
           <div className="space-y-3 text-sm">
             {[
-              { label: '참여 기간', value: '2025.01 - 현재' },
+              { label: '참여 기간', value: '2026.01 - 현재' },
               { label: '참여 인원', value: '1명 (기획/디자인/풀스택 전담)' },
               {
                 label: '담당 역할',
