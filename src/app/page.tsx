@@ -30,7 +30,7 @@ export default function Home() {
           {/* Text */}
           <div className="lg:col-span-7">
             <p className="eyebrow mb-6 animate-fade-up">
-              Full-stack Developer — Incheon
+              풀스택 개발자 김혜진 — Incheon
             </p>
 
             <h1 className="text-5xl md:text-6xl xl:text-[4.25rem] font-extrabold tracking-[-0.03em] leading-[1.08] mb-7">
@@ -43,7 +43,8 @@ export default function Home() {
             </h1>
 
             <p className="text-ink-soft text-base md:text-lg leading-relaxed max-w-md mb-9 animate-fade-up delay-300">
-              문제의 본질을 파악해 앱부터 서버·인프라까지 직접 만들고,
+              풀스택 개발자 김혜진입니다. React Native 앱부터 Next.js·NestJS
+              서버, AWS 인프라까지 직접 만들고,
               <br className="hidden md:block" />
               실사용자가 있는 서비스를 책임지고 운영합니다.
             </p>

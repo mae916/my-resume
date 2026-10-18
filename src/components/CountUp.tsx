@@ -9,24 +9,21 @@ interface CountUpProps {
   durationMs?: number;
 }
 
-/** 뷰포트 진입 시 숫자가 0부터 차오르는 카운터 */
+/** 뷰포트 진입 시 숫자가 0부터 차오르는 카운터. 서버 HTML에는 최종값이 들어가 검색엔진이 실제 숫자를 읽는다 */
 export default function CountUp({ value, className, durationMs = 900 }: CountUpProps) {
   const match = value.match(/^(\d+)(.*)$/);
   const target = match ? parseInt(match[1], 10) : null;
   const suffix = match ? match[2] : '';
 
   const ref = useRef<HTMLSpanElement>(null);
-  const [current, setCurrent] = useState(0);
+  const [current, setCurrent] = useState(target ?? 0);
   const [started, setStarted] = useState(false);
 
   useEffect(() => {
     const el = ref.current;
     if (!el || target === null) return;
 
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      setCurrent(target);
-      return;
-    }
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     const observer = new IntersectionObserver(
       ([entry]) => {
