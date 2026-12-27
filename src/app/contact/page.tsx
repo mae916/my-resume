@@ -90,7 +90,7 @@ export default function ContactPage() {
                 <span className="ios-icon bg-ios-green">
                   <Clock size={16} />
                 </span>
-                <span className="text-sm text-ink">보통 1–2일 내로 회신드립니다</span>
+                <span className="text-sm text-ink">보통 1-2일 내로 회신드립니다</span>
               </div>
               <div className="ios-list-row">
                 <span className="ios-icon bg-[#FF9500]">

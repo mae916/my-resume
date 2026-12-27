@@ -43,7 +43,7 @@ export default function Skills() {
           <span className="mac-dot bg-ios-red" />
           <span className="mac-dot bg-ios-yellow" />
           <span className="mac-dot bg-ios-green" />
-          <span className="mac-title">App Store — 내 기술 스택</span>
+          <span className="mac-title">App Store - 내 기술 스택</span>
         </div>
         <ul className="divide-y divide-black/[0.05]">
           {skills.map((skill, index) => (

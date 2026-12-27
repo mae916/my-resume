@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 
 interface CountUpProps {
-  /** 예: "5+", "10+", "4", "A–Z" (숫자로 시작하지 않으면 그대로 표시) */
+  /** 예: "5+", "10+", "4", "A-Z" (숫자로 시작하지 않으면 그대로 표시) */
   value: string;
   className?: string;
   durationMs?: number;

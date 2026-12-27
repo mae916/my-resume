@@ -97,7 +97,7 @@ export default function ContactForm() {
         <span className="mac-dot bg-ios-red" />
         <span className="mac-dot bg-ios-yellow" />
         <span className="mac-dot bg-ios-green" />
-        <span className="mac-title">새 메시지 — 받는 사람: 김혜진</span>
+        <span className="mac-title">새 메시지 - 받는 사람: 김혜진</span>
       </div>
 
       <form onSubmit={handleSubmit} className="p-6 md:p-7">

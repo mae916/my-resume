@@ -217,7 +217,7 @@ export default function RootLayout({
                 <span className="mac-dot bg-ios-red" />
                 <span className="mac-dot bg-ios-yellow" />
                 <span className="mac-dot bg-ios-green" />
-                <span className="mac-title">contact — hyejin.dev</span>
+                <span className="mac-title">contact - hyejin.dev</span>
               </div>
               <div className="p-8 md:p-10 flex flex-col md:flex-row md:items-center justify-between gap-8">
                 <div>
@@ -253,7 +253,7 @@ export default function RootLayout({
             {/* Copyright */}
             <div className="mt-8 flex flex-col md:flex-row items-center justify-between gap-3">
               <p className="text-tiny text-muted">
-                Kim Hyejin — Full-stack Developer, Incheon
+                Kim Hyejin - Full-stack Developer, Incheon
               </p>
               <p className="text-tiny text-muted">
                 &copy; {new Date().getFullYear()} All rights reserved

@@ -29,7 +29,7 @@ export const skills: SkillItem[] = [
     name: 'NestJS',
     icon: '/icons/nestjs.svg',
     description:
-      '모듈 아키텍처와 DI 기반으로 REST API 548개 규모의 백엔드를 설계·운영합니다. 결제·환불·정산, 본인인증, 실시간 채팅 등 커머스 코어 도메인을 직접 구현했고, 자동 테스트를 배포 게이트로 운영합니다.',
+      '모듈 구조와 DI 기반으로 백엔드를 설계하고 운영했습니다. 결제·환불·정산, 본인인증, 실시간 채팅 같은 핵심 기능을 직접 구현했고, 자동 테스트를 통과해야 배포되도록 구성했습니다.',
   },
   {
     name: 'Express',
@@ -47,7 +47,7 @@ export const skills: SkillItem[] = [
     name: 'AWS',
     icon: '/icons/aws.svg',
     description:
-      'EC2·ECS Fargate·RDS·S3·KMS·Amplify·Route53으로 서비스 인프라를 구축·운영합니다. IAM 권한 정리, 시크릿 관리, 백업 정책 수립 등 보안·운영 체계를 직접 설계했습니다.',
+      'EC2, ECS, RDS, S3 등으로 서비스 인프라를 구축하고 운영했습니다. 권한 관리, 시크릿 관리, 백업 정책도 직접 잡았습니다.',
   },
   {
     name: 'Docker / CI-CD',

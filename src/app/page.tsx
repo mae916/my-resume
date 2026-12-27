@@ -31,7 +31,7 @@ export default function Home() {
           {/* Text */}
           <div className="lg:col-span-7">
             <p className="eyebrow mb-6 animate-fade-up">
-              풀스택 개발자 김혜진 — Incheon
+              풀스택 개발자 김혜진 - Incheon
             </p>
 
             <h1 className="text-5xl md:text-6xl xl:text-[4.25rem] font-extrabold tracking-[-0.03em] leading-[1.08] mb-7">
@@ -96,7 +96,7 @@ export default function Home() {
                   size={18}
                   className="text-ink fill-white mt-4 drop-shadow"
                 />
-                <span className="ui-tooltip">김혜진 — Kim Hyejin</span>
+                <span className="ui-tooltip">김혜진 - Kim Hyejin</span>
               </div>
 
               {/* 상태 배지 */}
@@ -125,9 +125,9 @@ export default function Home() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
             { number: getYearsOfExperienceLabel(), label: '년차 개발자' },
-            { number: '10+', label: '프로젝트 출시' },
-            { number: '4', label: '운영 중인 서비스' },
-            { number: 'A–Z', label: '앱 · 서버 · 인프라' },
+            { number: 'Web', label: 'React · Next.js · Vue' },
+            { number: 'App', label: 'React Native 스토어 출시' },
+            { number: 'A-Z', label: '앱 · 서버 · 인프라' },
           ].map((stat, i) => (
             <Reveal key={stat.label} delay={i * 90}>
               <div className="glass-card rounded-[22px] p-6 flex flex-col justify-between min-h-[130px] hover:-translate-y-1 transition-all duration-300">

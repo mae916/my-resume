@@ -68,7 +68,7 @@ export default function Project() {
                 <span className="flex-1 flex items-center justify-center gap-1.5 bg-white rounded-lg py-1 text-tiny text-muted font-medium border border-black/[0.04] truncate px-3">
                   <Lock size={9} className="shrink-0" />
                   <span className="truncate">
-                    {String(index + 1).padStart(2, '0')} — {name}
+                    {String(index + 1).padStart(2, '0')} - {name}
                   </span>
                 </span>
                 <Share
