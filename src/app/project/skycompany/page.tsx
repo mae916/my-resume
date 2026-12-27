@@ -1,16 +1,16 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowLeft, ExternalLink } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: '하늘위컴퍼니 - 디지털 추모관 플랫폼',
   description:
-    '고인과 반려동물을 위한 온라인 추모관 SaaS. 기획부터 실서비스 배포·운영까지 1인 풀스택으로 개발한 프로젝트입니다.',
+    '고인과 반려동물을 위한 온라인 추모관 SaaS. 기획부터 실서비스 배포까지 1인 풀스택으로 개발한 프로젝트입니다.',
   openGraph: {
     title: '하늘위컴퍼니 - 디지털 추모관 플랫폼 | 김혜진 포트폴리오',
     description:
-      '고인과 반려동물을 위한 온라인 추모관 SaaS. 기획부터 실서비스 배포·운영까지 1인 풀스택으로 개발한 프로젝트입니다.',
+      '고인과 반려동물을 위한 온라인 추모관 SaaS. 기획부터 실서비스 배포까지 1인 풀스택으로 개발한 프로젝트입니다.',
     images: [
       {
         url: '/images/project/skycompany.png',
@@ -109,19 +109,8 @@ export default function SkyCompanyPage() {
             하늘위컴퍼니
           </h1>
           <p className="text-muted text-lg">
-            고인과 반려동물을 위한 디지털 추모관 SaaS - 기획부터 운영까지 1인 풀스택
+            고인과 반려동물을 위한 디지털 추모관 SaaS - 기획부터 배포까지 1인 풀스택
           </p>
-        </div>
-        <div className="flex gap-3">
-          <a
-            href="https://skyup2025.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn-primary"
-          >
-            <span>사이트 방문</span>
-            <ExternalLink size={14} />
-          </a>
         </div>
       </div>
 
@@ -159,7 +148,7 @@ export default function SkyCompanyPage() {
                 label: '담당 역할',
                 value: '프론트엔드, 백엔드, 인프라, 운영',
               },
-              { label: '프로젝트 유형', value: 'B2C SaaS (실서비스 운영 중)' },
+              { label: '프로젝트 유형', value: 'B2C SaaS (실서비스 배포)' },
             ].map((item) => (
               <div key={item.label} className="flex gap-4">
                 <span className="text-muted min-w-[100px]">{item.label}</span>
@@ -177,7 +166,7 @@ export default function SkyCompanyPage() {
               'Playwright E2E 테스트로 인증·결제·환불 핵심 흐름의 회귀 방지',
               '한국어·일본어 번역 키를 동기화해 두 언어 동시 지원',
               '운영 중 스키마 변경을 무중단으로 반영',
-              '7개월간 단독 개발, 실서비스 운영 중',
+              '7개월간 단독 개발, 실서비스 배포',
             ].map((item, index) => (
               <li
                 key={index}
