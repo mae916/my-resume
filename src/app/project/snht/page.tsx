@@ -117,7 +117,7 @@ export default function SNHTPage() {
               'Next.js 16 App Router 기반 프로젝트 아키텍처 설계',
               'GSAP ScrollTrigger 활용 스크롤 기반 애니메이션 구현',
               '다국어 지원 (한국어/영어) - next-intl 적용',
-              '반응형 디자인 (PC/Tablet/Mobile) - 179개 이미지 최적화',
+              '반응형 디자인 (PC/Tablet/Mobile), 기기별 이미지 최적화',
               'Resend API 연동 문의 폼 구현 (파일 첨부 지원)',
               'SEO 최적화 - JSON-LD, 메타데이터, 사이트맵',
               '카카오맵 API 연동 오시는 길 페이지',
@@ -179,11 +179,11 @@ export default function SNHTPage() {
             },
             {
               title: '다국어 지원',
-              description: 'next-intl을 활용하여 한국어/영어 완벽 지원. 644줄의 번역 파일로 전체 콘텐츠를 커버합니다.',
+              description: 'next-intl로 한국어와 영어를 지원합니다. 전체 콘텐츠를 번역 파일로 관리합니다.',
             },
             {
               title: '반응형 이미지',
-              description: 'PC/Tablet/Mobile 각 디바이스별 최적화된 179개 이미지로 빠른 로딩 속도를 보장합니다.',
+              description: 'PC, 태블릿, 모바일에 맞춰 이미지를 따로 준비해 로딩을 줄였습니다.',
             },
             {
               title: '이메일 폼',
