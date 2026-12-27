@@ -170,15 +170,14 @@ export default function HidiaPage() {
         </div>
 
         <div className="card">
-          <h2 className="text-lg font-semibold text-ink mb-4">핵심 지표</h2>
+          <h2 className="text-lg font-semibold text-ink mb-4">주요 작업</h2>
           <ul className="space-y-2">
             {[
-              '실사용자 225명+, 등록 업체 269개+의 상용 서비스 운영',
-              '6개월간 403 커밋 단독 기여 (프로젝트 전체 커밋의 41%)',
-              '총 166개 화면 (메인 웹 107 + 관리자 46 + 파트너 13)',
-              '포인트 시스템 0→1 구축 - API 14개+, 화면 8개 신규 개발',
-              '통합 시나리오 테스트 125개+ (예약·포인트·리뷰·견적·알림)',
-              'GitHub Actions CI/CD 구축 - 배포 소요 2~3분',
+              '운영 중인 상용 서비스를 이관받아 6개월간 단독으로 개발·운영',
+              '메인 웹, 관리자, 파트너 화면 전반을 맡아 수정·추가',
+              'QR·GPS 포인트 시스템을 처음부터 구축',
+              '예약·포인트·리뷰·견적·알림 흐름에 통합 시나리오 테스트 적용',
+              'GitHub Actions로 개발·운영 서버 자동 배포 구축',
             ].map((item, index) => (
               <li
                 key={index}

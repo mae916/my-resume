@@ -170,15 +170,14 @@ export default function SkyCompanyPage() {
         </div>
 
         <div className="card">
-          <h2 className="text-lg font-semibold text-ink mb-4">핵심 지표</h2>
+          <h2 className="text-lg font-semibold text-ink mb-4">주요 작업</h2>
           <ul className="space-y-2">
             {[
-              'TypeScript 약 46,000줄 - 페이지 78개, 컴포넌트 89개, REST API 97개',
-              '사용자·어드민·펫어드민 3개 서비스를 단일 코드베이스로 운영',
-              'Playwright E2E 194건으로 인증·결제·환불 핵심 플로우 회귀 방지',
-              '번역 키 1,560개 × 2개 언어(한국어/일본어) 완전 동기화',
-              'Prisma 마이그레이션 23회 - 운영 중 무중단 스키마 진화',
-              '7개월간 875 커밋, 실서비스 운영 중',
+              '사용자·어드민·펫어드민 세 서비스를 단일 코드베이스로 운영',
+              'Playwright E2E 테스트로 인증·결제·환불 핵심 흐름의 회귀 방지',
+              '한국어·일본어 번역 키를 동기화해 두 언어 동시 지원',
+              '운영 중 스키마 변경을 무중단으로 반영',
+              '7개월간 단독 개발, 실서비스 운영 중',
             ].map((item, index) => (
               <li
                 key={index}
