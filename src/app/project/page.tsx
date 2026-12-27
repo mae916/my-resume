@@ -79,13 +79,29 @@ export default function Project() {
 
               {/* Screenshot */}
               <div className="relative overflow-hidden aspect-[16/9]">
-                <Image
-                  fill
-                  src={project.image}
-                  alt={`${name} 프로젝트`}
-                  sizes="(min-width: 768px) 480px, 100vw"
-                  className="object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
-                />
+                {project.image ? (
+                  <Image
+                    fill
+                    src={project.image}
+                    alt={`${name} 프로젝트`}
+                    sizes="(min-width: 768px) 480px, 100vw"
+                    className="object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
+                  />
+                ) : (
+                  <div
+                    className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-gradient-to-br from-[#DDEBFF] to-[#E3D5FF] px-6 text-center"
+                    aria-hidden="true"
+                  >
+                    <span className="text-2xl md:text-3xl font-extrabold tracking-tight text-ink">
+                      {name}
+                    </span>
+                    {subtitle && (
+                      <span className="text-sm font-medium text-ink-soft">
+                        {subtitle}
+                      </span>
+                    )}
+                  </div>
+                )}
               </div>
 
               {/* Content */}
@@ -96,6 +112,11 @@ export default function Project() {
                 {subtitle && (
                   <p className="mt-0.5 text-sm font-medium text-muted">
                     {subtitle}
+                  </p>
+                )}
+                {(project.period || project.role) && (
+                  <p className="mt-1.5 text-tiny font-medium text-muted">
+                    {[project.period, project.role].filter(Boolean).join(' · ')}
                   </p>
                 )}
                 <p className="mt-2.5 text-sm text-ink-soft leading-relaxed line-clamp-2">

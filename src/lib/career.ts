@@ -6,7 +6,7 @@ export const getYearsOfExperience = () => {
   return new Date().getFullYear() - CAREER_START_YEAR + 1;
 };
 
-// 경력 연차 문자열 (예: "4+")
+// 경력 연차 문자열 (예: "5") - 2022.04 시작 기준 연차라 "+"는 붙이지 않는다
 export const getYearsOfExperienceLabel = () => {
-  return `${getYearsOfExperience()}+`;
+  return `${getYearsOfExperience()}`;
 };

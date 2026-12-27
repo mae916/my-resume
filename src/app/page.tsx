@@ -10,7 +10,8 @@ import CountUp from '@/components/CountUp';
 import { ArrowUpRight, ArrowRight, MousePointer2 } from 'lucide-react';
 
 export default function Home() {
-  const selectedWork = projectList.slice(0, 4);
+  // 홈 폴더 그리드는 스크린샷이 있는 프로젝트만 노출
+  const selectedWork = projectList.filter((p) => p.image).slice(0, 4);
 
   return (
     <div className="relative">

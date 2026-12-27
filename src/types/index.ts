@@ -15,7 +15,10 @@ export interface WorkItem {
 // Project 관련 타입
 export interface ProjectItem {
   title: string;
-  image: string;
+  /** 스크린샷이 없으면 이름으로 만든 커버를 대신 보여준다 */
+  image?: string;
+  period?: string;
+  role?: string;
   tags: string[];
   link: string;
   description: string;
