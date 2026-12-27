@@ -53,8 +53,8 @@ export const workData: WorkItem[] = [
   {
     period: '2026.08 – 현재',
     company: '대기업 클라우드 모니터링 포털 (상주)',
-    desc: '대기업 고객사의 클라우드 로그 모니터링 포털에서 프론트엔드를 맡고 있습니다. 고객사 현장에 상주하면서 운영 중인 화면을 고치고 새 기능을 붙이는 일이 대부분이고, 중간에 한 달은 옆 팀 신규 프로젝트의 화면 개발을 같이 했습니다. Vue 3, Quasar, TypeScript로 된 pnpm 모노레포에서 작업합니다.',
-    tags: ['Vue 3', 'Quasar', 'TypeScript', 'Pinia', 'Vite'],
+    desc: '대기업 고객사의 클라우드 로그 모니터링 포털에서 프론트엔드를 맡고 있습니다. 고객사 현장에 상주하면서 운영 중인 화면을 고치고 새 기능을 붙이는 일이 대부분입니다. Vue 3, Quasar, TypeScript로 작업합니다.',
+    tags: ['Vue 3', 'Quasar', 'TypeScript'],
   },
   {
     period: '2026.04 – 2026.08',
