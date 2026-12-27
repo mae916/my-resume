@@ -5,7 +5,7 @@ export const skills: SkillItem[] = [
     name: 'React / React Native',
     icon: '/icons/react.svg',
     description:
-      'React로 웹을, React Native(Expo)로 모바일 앱을 개발합니다. 122개 화면 규모의 앱을 혼자 개발해 App Store·Play 스토어 심사 대응까지 완료했고, EAS 빌드와 OTA 업데이트로 배포를 운영합니다.',
+      'React로 웹을, React Native(Expo)로 모바일 앱을 개발합니다. 앱을 혼자 개발해 App Store·Play 스토어 심사 대응까지 완료했고, EAS 빌드와 OTA 업데이트로 배포를 운영합니다.',
   },
   {
     name: 'Next.js',
@@ -41,7 +41,7 @@ export const skills: SkillItem[] = [
     name: 'PostgreSQL / MongoDB',
     icon: '/icons/postgresql.svg',
     description:
-      '136개 테이블 규모의 스키마 설계, 월 단위 파티셔닝, 무중단 DB 구조 전환을 수행했습니다. MongoDB Atlas 운영 환경에서 인덱스 설계와 Aggregation 최적화 경험이 있습니다.',
+      '스키마 설계, 월 단위 파티셔닝, 무중단 DB 구조 전환을 수행했습니다. MongoDB Atlas 운영 환경에서 인덱스 설계와 Aggregation 최적화 경험이 있습니다.',
   },
   {
     name: 'AWS',
