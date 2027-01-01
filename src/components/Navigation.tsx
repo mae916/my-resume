@@ -71,7 +71,7 @@ export default function Navigation() {
                   <Link
                     href={href}
                     className={classNames(
-                      'block px-2.5 md:px-4 py-1.5 rounded-full text-[11px] md:text-[13px] font-medium hover:scale-105',
+                      'block px-1.5 min-[340px]:px-2 min-[390px]:px-2.5 md:px-4 py-1.5 rounded-full text-[11px] md:text-[13px] font-medium hover:scale-105',
                       'transition-all duration-200 whitespace-nowrap',
                       isActive
                         ? 'bg-ink text-white shadow-chip'

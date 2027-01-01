@@ -137,7 +137,7 @@ export default function Project() {
           );
 
           return (
-            <Reveal key={project.title} delay={(index % 2) * 90} className="h-full">
+            <Reveal key={project.title} delay={(index % 2) * 90} className="h-full min-w-0">
               {isInternal ? (
                 <Link
                   href={project.link}

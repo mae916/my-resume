@@ -154,7 +154,7 @@ export default function InsurancePackagePage() {
         </h1>
         <p className="text-ink-soft text-lg max-w-xl leading-relaxed mb-8">
           명함에 있는 QR코드를 휴대폰으로 찍으면 설계사님 소개 페이지가 열립니다.
-          이 소개 페이지와 명함을 한 번에 만들어 드립니다.
+          <br />이 소개 페이지와 명함을 한 번에 만들어 드립니다.
         </p>
         <div className="flex flex-wrap items-center gap-3">
           <Link href="/contact" className="btn btn-primary">
