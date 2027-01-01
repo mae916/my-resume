@@ -231,7 +231,7 @@ export default function InsurancePackagePage() {
         <div className="grid gap-4 md:grid-cols-2">
           <Reveal>
             <Image
-              src="/images/package/insurance-namecard-front.png"
+              src="/images/package/insurance-namecard-front-full.png"
               alt="보험설계사 명함 앞면"
               width={769}
               height={427}
@@ -249,7 +249,7 @@ export default function InsurancePackagePage() {
           </Reveal>
         </div>
         <p className="mt-4 text-sm text-muted">
-          실제로 인쇄한 명함입니다. 전화번호는 가렸습니다.
+          실제로 인쇄한 명함입니다.
         </p>
       </section>
 
