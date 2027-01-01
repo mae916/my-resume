@@ -195,6 +195,22 @@ export default function JagangPage() {
         </div>
       </div>
 
+      {/* 제작 의뢰 안내 */}
+      <Link
+        href="/package/insurance"
+        className="card flex flex-col md:flex-row md:items-center justify-between gap-4 mb-16 hover:border-accent/30"
+      >
+        <div>
+          <p className="text-base font-semibold text-ink mb-1">
+            같은 구성으로 만들고 싶으신가요?
+          </p>
+          <p className="text-sm text-muted">
+            소개 페이지와 명함을 함께 만드는 패키지의 포함 내용과 가격을 정리해 두었습니다.
+          </p>
+        </div>
+        <span className="btn btn-primary shrink-0">패키지 보기</span>
+      </Link>
+
       {/* Features */}
       <div>
         <h2 className="text-2xl font-bold text-ink text-center mb-10">
