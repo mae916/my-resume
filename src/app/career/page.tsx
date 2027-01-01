@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
-import type { WorkItem, EducationItem } from '@/types';
-import { workData, educationData } from '@/data/career';
+import type { WorkItem } from '@/types';
+import { workData } from '@/data/career';
 import Reveal from '@/components/Reveal';
 
 export const metadata: Metadata = {
@@ -87,38 +87,6 @@ export default function Career() {
           </article>
           </Reveal>
         ))}
-      </div>
-
-      {/* Education - 리스트 윈도우 */}
-      <div className="mt-16 max-w-3xl">
-        <div className="mb-6">
-          <p className="eyebrow mb-2">Education</p>
-          <h2 className="text-2xl md:text-3xl font-bold tracking-tight">교육 이수</h2>
-        </div>
-        <div className="mac-window">
-          <div className="mac-titlebar">
-            <span className="mac-dot bg-ios-red" />
-            <span className="mac-dot bg-ios-yellow" />
-            <span className="mac-dot bg-ios-green" />
-            <span className="mac-title">education.list</span>
-          </div>
-          <ul className="divide-y divide-black/[0.05]">
-            {educationData.map((item: EducationItem, idx: number) => (
-              <li
-                key={idx}
-                className="px-5 md:px-6 py-4 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5 hover:bg-paper/60 transition-colors"
-              >
-                <span className="shrink-0 text-tiny font-medium text-muted w-[130px]">
-                  {item.period}
-                </span>
-                <span className="text-sm font-semibold text-ink whitespace-nowrap">
-                  {item.school}
-                </span>
-                <span className="text-sm text-ink-soft">{item.major}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
       </div>
     </section>
   );
