@@ -278,6 +278,47 @@ export default function InsurancePackagePage() {
         </div>
       </section>
 
+      {/* 명함 예시 */}
+      <section className="pb-16 lg:pb-24" aria-labelledby="card-title">
+        <p className="eyebrow mb-3">명함</p>
+        <h2 id="card-title" className="text-2xl lg:text-3xl font-bold mb-8">
+          명함은 이렇게 나옵니다
+        </h2>
+        <div className="grid gap-4 md:grid-cols-2">
+          <Reveal>
+            <figure>
+              <Image
+                src="/images/package/insurance-card-front.png"
+                alt="보험설계사 명함 앞면"
+                width={769}
+                height={427}
+                className="w-full h-auto rounded-xl border border-black/[0.08] shadow-widget"
+              />
+              <figcaption className="mt-3 text-sm text-muted">
+                앞면: 사진과 이름, 경력
+              </figcaption>
+            </figure>
+          </Reveal>
+          <Reveal delay={80}>
+            <figure>
+              <Image
+                src="/images/package/insurance-card-back.png"
+                alt="보험설계사 명함 뒷면"
+                width={769}
+                height={427}
+                className="w-full h-auto rounded-xl border border-black/[0.08] shadow-widget"
+              />
+              <figcaption className="mt-3 text-sm text-muted">
+                뒷면: 인사말과 QR코드
+              </figcaption>
+            </figure>
+          </Reveal>
+        </div>
+        <p className="mt-5 text-sm text-muted leading-relaxed">
+          실제로 인쇄한 명함입니다. 회사 로고와 전화번호는 가렸습니다.
+        </p>
+      </section>
+
       {/* 포함 내용 */}
       <section className="pb-16 lg:pb-24" aria-labelledby="included-title">
         <p className="eyebrow mb-3">포함 내용</p>
