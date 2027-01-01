@@ -145,10 +145,10 @@ export default function InsurancePackagePage() {
           {/* 휴대폰에서는 휴대폰 화면을 크게 */}
           <div className="md:hidden mx-auto w-[260px] rounded-[34px] border-[8px] border-ink bg-white shadow-window overflow-hidden">
             <Image
-              src="/images/package/insurance-mobile.png"
+              src="/images/package/insurance-site-mobile.png"
               alt="휴대폰에서 본 보험설계사 소개 페이지"
               width={378}
-              height={724}
+              height={800}
               className="w-full h-auto"
               priority
             />
@@ -164,20 +164,20 @@ export default function InsurancePackagePage() {
                 <span className="mac-title">실제로 운영 중인 설계사 소개 페이지</span>
               </div>
               <Image
-                src="/images/package/insurance-desktop.png"
+                src="/images/package/insurance-site-desktop.png"
                 alt="컴퓨터에서 본 보험설계사 소개 페이지"
                 width={1600}
-                height={812}
+                height={913}
                 className="w-full h-auto"
                 priority
               />
             </div>
             <div className="absolute -bottom-10 right-8 w-[168px] rounded-[26px] border-[6px] border-ink bg-white shadow-window overflow-hidden">
               <Image
-                src="/images/package/insurance-mobile.png"
+                src="/images/package/insurance-site-mobile.png"
                 alt="휴대폰에서 본 보험설계사 소개 페이지"
                 width={378}
-                height={724}
+                height={800}
                 className="w-full h-auto"
               />
             </div>
@@ -231,7 +231,7 @@ export default function InsurancePackagePage() {
         <div className="grid gap-4 md:grid-cols-2">
           <Reveal>
             <Image
-              src="/images/package/insurance-card-front.png"
+              src="/images/package/insurance-namecard-front.png"
               alt="보험설계사 명함 앞면"
               width={769}
               height={427}
@@ -240,7 +240,7 @@ export default function InsurancePackagePage() {
           </Reveal>
           <Reveal delay={80}>
             <Image
-              src="/images/package/insurance-card-back.png"
+              src="/images/package/insurance-namecard-back.png"
               alt="보험설계사 명함 뒷면"
               width={769}
               height={427}
