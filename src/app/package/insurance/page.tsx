@@ -288,20 +288,62 @@ export default function InsurancePackagePage() {
           소개 페이지와 명함을 합친 가격입니다
         </h2>
         <div className="grid gap-6 lg:grid-cols-5">
-          <div className="card lg:col-span-2 flex flex-col lg:self-start">
-            <p className="text-sm font-semibold text-muted mb-2">소개 페이지 + 명함</p>
-            <p className="text-lg text-muted line-through decoration-2">121만 원</p>
-            <p className="text-4xl lg:text-5xl font-extrabold tracking-tight">
-              99<span className="text-2xl font-bold">만 원</span>
+          <div className="lg:col-span-2 flex flex-col">
+            <p className="text-tiny font-semibold text-muted tracking-[0.1em] px-4 mb-2">
+              소개 페이지 + 명함
             </p>
-            <p className="text-sm text-muted mt-2 mb-6">소개 할인가 · 부가세 포함</p>
-            <p className="text-sm text-ink-soft leading-relaxed mb-6">
-              시작할 때 절반, 완성된 뒤에 나머지 절반을 받습니다.
-            </p>
-            <Link href="/contact" className="btn btn-primary mt-auto">
-              <span>문의하기</span>
-              <ArrowUpRight size={15} />
-            </Link>
+            <div className="card flex flex-col flex-1">
+              <p className="text-lg text-muted line-through decoration-2">121만 원</p>
+              <p className="text-4xl lg:text-5xl font-extrabold tracking-tight">
+                99<span className="text-2xl font-bold">만 원</span>
+              </p>
+              <p className="text-sm text-muted mt-2 mb-6">소개 할인가 · 부가세 포함</p>
+
+              <dl className="space-y-2.5 text-sm pb-5 mb-5 border-b border-black/[0.06]">
+                <div className="flex justify-between gap-4">
+                  <dt className="text-ink-soft">소개 페이지 제작</dt>
+                  <dd className="font-medium">100만 원</dd>
+                </div>
+                <div className="flex justify-between gap-4">
+                  <dt className="text-ink-soft">명함 디자인과 인쇄 1회</dt>
+                  <dd className="font-medium">10만 원</dd>
+                </div>
+                <div className="flex justify-between gap-4">
+                  <dt className="text-accent font-medium">소개 할인</dt>
+                  <dd className="font-medium text-accent">-20만 원</dd>
+                </div>
+                <div className="flex justify-between gap-4">
+                  <dt className="text-ink-soft">부가세</dt>
+                  <dd className="font-medium">9만 원</dd>
+                </div>
+              </dl>
+
+              <dl className="space-y-4 text-sm mb-6">
+                <div>
+                  <dt className="font-semibold text-ink">결제</dt>
+                  <dd className="text-ink-soft leading-relaxed mt-0.5">
+                    시작할 때 절반, 완성된 뒤에 나머지 절반을 받습니다.
+                  </dd>
+                </div>
+                <div>
+                  <dt className="font-semibold text-ink">기간</dt>
+                  <dd className="text-ink-soft leading-relaxed mt-0.5">
+                    자료를 받은 날부터 1~2주면 끝납니다.
+                  </dd>
+                </div>
+                <div>
+                  <dt className="font-semibold text-ink">증빙</dt>
+                  <dd className="text-ink-soft leading-relaxed mt-0.5">
+                    세금계산서나 현금영수증을 발행해 드립니다.
+                  </dd>
+                </div>
+              </dl>
+
+              <Link href="/contact" className="btn btn-primary mt-auto">
+                <span>문의하기</span>
+                <ArrowUpRight size={15} />
+              </Link>
+            </div>
           </div>
 
           <div className="lg:col-span-3">
