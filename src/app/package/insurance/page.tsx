@@ -317,7 +317,7 @@ export default function InsurancePackagePage() {
           </Reveal>
         </div>
         <p className="mt-5 text-sm text-muted leading-relaxed">
-          실제로 인쇄한 명함입니다. 회사 로고와 전화번호는 가렸습니다.
+          실제로 인쇄한 명함입니다. 전화번호는 가렸습니다.
         </p>
       </section>
 
