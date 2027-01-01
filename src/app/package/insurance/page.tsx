@@ -394,10 +394,11 @@ export default function InsurancePackagePage() {
         <div className="grid gap-6 lg:grid-cols-5">
           <div className="card lg:col-span-2 flex flex-col">
             <p className="text-sm font-semibold text-muted mb-2">소개 페이지 + 명함</p>
+            <p className="text-lg text-muted line-through decoration-2">121만 원</p>
             <p className="text-4xl lg:text-5xl font-extrabold tracking-tight">
-              121<span className="text-2xl font-bold">만 원</span>
+              99<span className="text-2xl font-bold">만 원</span>
             </p>
-            <p className="text-sm text-muted mt-2 mb-6">부가세 포함</p>
+            <p className="text-sm text-muted mt-2 mb-6">소개 할인가 · 부가세 포함</p>
             <dl className="space-y-2.5 text-sm mb-6">
               <div className="flex justify-between gap-4">
                 <dt className="text-ink-soft">소개 페이지 제작</dt>
@@ -408,8 +409,12 @@ export default function InsurancePackagePage() {
                 <dd className="font-medium">10만 원</dd>
               </div>
               <div className="flex justify-between gap-4">
+                <dt className="text-accent font-medium">소개 할인</dt>
+                <dd className="font-medium text-accent">-20만 원</dd>
+              </div>
+              <div className="flex justify-between gap-4">
                 <dt className="text-ink-soft">부가세</dt>
-                <dd className="font-medium">11만 원</dd>
+                <dd className="font-medium">9만 원</dd>
               </div>
             </dl>
             <p className="text-sm text-ink-soft leading-relaxed mb-6">
