@@ -11,6 +11,8 @@ export default function Navigation() {
   const pathname = usePathname();
   const sentinelRef = useRef<HTMLDivElement | null>(null);
   const [isSticky, setIsSticky] = useState(false);
+  // 제작 안내(패키지) 페이지는 개발자용 메뉴를 숨긴다
+  const isPackage = pathname.startsWith('/package');
 
   useEffect(() => {
     const sentinel = sentinelRef.current;
@@ -56,7 +58,12 @@ export default function Navigation() {
           </Link>
 
           {/* Nav Links - 세그먼트 필 */}
-          <ul className="glass-card flex items-center gap-0.5 md:gap-1 rounded-full p-1">
+          <ul
+            className={classNames(
+              'glass-card items-center gap-0.5 md:gap-1 rounded-full p-1',
+              isPackage ? 'hidden' : 'flex'
+            )}
+          >
             {navItems.map(({ href, label }) => {
               const isActive = isActiveLink(pathname, href);
               return (
@@ -91,7 +98,7 @@ export default function Navigation() {
             )}
             aria-label="문의하기"
           >
-            <span>Contact</span>
+            <span>{isPackage ? '문의하기' : 'Contact'}</span>
             <ArrowUpRight
               size={13}
               className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import Link from 'next/link';
 import Navigation from '@/components/Navigation';
 import FloatingBtn from '@/components/FloatingBtn';
+import HideOnPath from '@/components/HideOnPath';
 import { getYearsOfExperience } from '@/lib/career';
 import '../styles/globals.css';
 
@@ -211,6 +212,7 @@ export default function RootLayout({
 
           {/* Footer */}
           <footer className="mt-10 pb-10">
+            <HideOnPath prefix="/package">
             {/* 알림 배너 스타일 CTA */}
             <div className="mac-window">
               <div className="mac-titlebar">
@@ -249,6 +251,7 @@ export default function RootLayout({
                 </div>
               </div>
             </div>
+            </HideOnPath>
 
             {/* Copyright */}
             <div className="mt-8 flex flex-col md:flex-row items-center justify-between gap-3">

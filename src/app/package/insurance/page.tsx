@@ -26,12 +26,19 @@ export const metadata: Metadata = {
       '명함의 QR코드를 찍으면 열리는 설계사 소개 페이지와 명함을 함께 만들어 드립니다.',
     images: [
       {
-        url: '/images/package/insurance-desktop.png',
-        width: 1600,
-        height: 812,
-        alt: '보험설계사 소개 페이지 화면',
+        url: '/images/package/insurance-og.png',
+        width: 1200,
+        height: 630,
+        alt: '보험설계사 소개 페이지 + 명함 제작',
       },
     ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: '보험설계사 소개 페이지 + 명함 제작 | 김혜진',
+    description:
+      '명함의 QR코드를 찍으면 열리는 설계사 소개 페이지와 명함을 함께 만들어 드립니다.',
+    images: ['/images/package/insurance-og.png'],
   },
 };
 
@@ -191,7 +198,20 @@ export default function InsurancePackagePage() {
       {/* 실제 화면 */}
       <section className="pb-16 lg:pb-24" aria-label="실제로 만든 화면">
         <Reveal>
-          <div className="relative">
+          {/* 휴대폰에서는 휴대폰 화면을 크게 */}
+          <div className="md:hidden mx-auto w-[260px] rounded-[34px] border-[8px] border-ink bg-white shadow-window overflow-hidden">
+            <Image
+              src="/images/package/insurance-mobile.png"
+              alt="휴대폰에서 본 보험설계사 소개 페이지"
+              width={378}
+              height={724}
+              className="w-full h-auto"
+              priority
+            />
+          </div>
+
+          {/* 컴퓨터에서는 큰 화면과 휴대폰 화면을 함께 */}
+          <div className="relative hidden md:block">
             <div className="mac-window">
               <div className="mac-titlebar">
                 <span className="mac-dot bg-ios-red" />
@@ -208,7 +228,7 @@ export default function InsurancePackagePage() {
                 priority
               />
             </div>
-            <div className="hidden md:block absolute -bottom-10 right-8 w-[168px] rounded-[26px] border-[6px] border-ink bg-white shadow-window overflow-hidden">
+            <div className="absolute -bottom-10 right-8 w-[168px] rounded-[26px] border-[6px] border-ink bg-white shadow-window overflow-hidden">
               <Image
                 src="/images/package/insurance-mobile.png"
                 alt="휴대폰에서 본 보험설계사 소개 페이지"
@@ -219,7 +239,7 @@ export default function InsurancePackagePage() {
             </div>
           </div>
         </Reveal>
-        <p className="mt-5 md:mt-14 text-sm text-muted">
+        <p className="mt-5 md:mt-14 text-sm text-muted text-center md:text-left">
           직접 눌러 보실 수 있습니다.{' '}
           <a
             href="https://jagang.jinproject.xyz"
