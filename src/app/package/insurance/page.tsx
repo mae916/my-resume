@@ -55,10 +55,37 @@ const howItWorks = [
 ];
 
 const included = [
-  '설계사님 소개 페이지 (인사말, 경력, 상담 사례, 연락처)',
-  '누르면 바로 연결되는 카카오톡 · 전화 버튼',
-  'QR코드가 들어간 명함 디자인과 인쇄 1회',
-  '이름을 검색하면 페이지가 나오도록 네이버 · 구글 등록',
+  {
+    title: '설계사님 소개 페이지',
+    description:
+      '인사말, 경력, 상담 사례, 연락처가 한 화면에 이어집니다. 위에서 아래로 넘기면서 읽는 방식입니다.',
+  },
+  {
+    title: '휴대폰에 맞춘 화면',
+    description:
+      '고객 대부분이 휴대폰으로 보기 때문에 휴대폰 화면을 먼저 맞춥니다. 컴퓨터에서도 잘 보입니다.',
+  },
+  {
+    title: '카카오톡 · 전화 버튼',
+    description: '번호를 저장하지 않아도 누르면 바로 연결됩니다.',
+  },
+  {
+    title: '문의 남기기',
+    description: '고객이 이름과 연락처를 적어 보내면 설계사님 메일로 도착합니다.',
+  },
+  {
+    title: '명함 디자인과 인쇄 1회',
+    description:
+      '소개 페이지와 같은 분위기로 앞뒷면을 디자인하고, QR코드를 넣어 인쇄해 보내 드립니다.',
+  },
+  {
+    title: '네이버 · 구글 등록',
+    description: '설계사님 이름으로 검색했을 때 페이지가 나올 수 있게 등록해 둡니다.',
+  },
+  {
+    title: '수정 두 번과 오픈 후 2주 무료 수정',
+    description: '완성 전에 두 번, 오픈하고 2주 동안은 무료로 고쳐 드립니다.',
+  },
 ];
 
 const toPrepare = [
@@ -261,7 +288,7 @@ export default function InsurancePackagePage() {
           소개 페이지와 명함을 합친 가격입니다
         </h2>
         <div className="grid gap-6 lg:grid-cols-5">
-          <div className="card lg:col-span-2 flex flex-col">
+          <div className="card lg:col-span-2 flex flex-col lg:self-start">
             <p className="text-sm font-semibold text-muted mb-2">소개 페이지 + 명함</p>
             <p className="text-lg text-muted line-through decoration-2">121만 원</p>
             <p className="text-4xl lg:text-5xl font-extrabold tracking-tight">
@@ -283,11 +310,16 @@ export default function InsurancePackagePage() {
             </p>
             <div className="ios-list">
               {included.map((item) => (
-                <div key={item} className="ios-list-row">
+                <div key={item.title} className="ios-list-row !items-start">
                   <span className="ios-icon bg-ios-green">
                     <Check size={16} />
                   </span>
-                  <span className="text-sm text-ink leading-relaxed">{item}</span>
+                  <span>
+                    <span className="block text-sm font-semibold text-ink">{item.title}</span>
+                    <span className="block text-sm text-ink-soft leading-relaxed mt-0.5">
+                      {item.description}
+                    </span>
+                  </span>
                 </div>
               ))}
             </div>
