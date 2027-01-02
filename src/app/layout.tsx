@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Navigation from '@/components/Navigation';
 import FloatingBtn from '@/components/FloatingBtn';
 import HideOnPath from '@/components/HideOnPath';
+import Analytics from '@/components/Analytics';
 import { getYearsOfExperience } from '@/lib/career';
 import '../styles/globals.css';
 
@@ -205,6 +206,7 @@ export default function RootLayout({
           }}
         />
 
+        <Analytics />
         <Navigation />
         <div className="mx-auto w-full max-w-5xl px-5 md:px-8">
           <main className="animate-fade-up">{children}</main>
